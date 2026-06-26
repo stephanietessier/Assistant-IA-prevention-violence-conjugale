@@ -1,0 +1,385 @@
+message,intent
+question : Il garde toutes mes cartes bancaires aujourd'hui,financial_abuse
+je veux te dire que Je crains d'être blessée si je rentre,physical_danger
+"j'ai besoin d'aide, Mon partenaire décide de mes vêtements et je ne sais pas quoi faire",coercive_control
+bonjour Elle connaît tous mes mots de passe aujourd'hui,digital_safety
+question : Elle me fait croire que tout est ma faute,emotional_abuse
+bonjour Elle connaît tous mes mots de passe merci,digital_safety
+je veux te dire que Je dois demander la permission pour tout et je ne sais pas quoi faire,coercive_control
+bonjour Où trouver de l'aide et je ne sais pas quoi faire,resource_request
+Il bloque la porte quand je veux partir,physical_danger
+J'ai besoin de soutien mais je ne sais pas à qui parler mais j'ai peur,general_support
+"j'ai besoin d'aide, Mon téléphone est peut-être surveillé aujourd'hui",digital_safety
+question : Elle m'a frappé pendant une dispute et je ne sais pas quoi faire,physical_danger
+bonjour Il me rabaisse tout le temps mais j'ai peur,emotional_abuse
+s'il te plaît Il critique tout ce que je fais et je ne sais pas quoi faire,emotional_abuse
+je veux te dire que Mon partenaire vérifie mon historique internet aujourd'hui,digital_safety
+"j'ai besoin d'aide, Je veux comprendre si ce que je vis est acceptable si possible",general_support
+s'il te plaît Elle contrôle mon argent aujourd'hui,financial_abuse
+Il garde toutes mes cartes bancaires,financial_abuse
+J'ai besoin d'un service d'aide près de chez moi et je ne sais pas quoi faire,resource_request
+je veux te dire que Mon partenaire décide de mes vêtements et je ne sais pas quoi faire,coercive_control
+bonjour J'ai peur qu'il me fasse du mal merci,physical_danger
+"j'ai besoin d'aide, Comment contacter un refuge mais j'ai peur",resource_request
+s'il te plaît Je veux comprendre si ce que je vis est acceptable aujourd'hui,general_support
+question : Il m'a poussée hier soir aujourd'hui,physical_danger
+bonjour Je veux chercher de l'aide sans qu'il le voie aujourd'hui,digital_safety
+je veux te dire que Il prend mon argent sans demander mais j'ai peur,financial_abuse
+Il m'a poussée hier soir merci,physical_danger
+Il suit ma localisation,digital_safety
+Elle surveille mes déplacements si possible,coercive_control
+bonjour Il menace de me tuer,emergency_help
+J'ai peur qu'il me fasse du mal aujourd'hui,physical_danger
+question : Elle vérifie toujours avec qui je parle,coercive_control
+question : Existe-t-il des ressources pour violence conjugale si possible,resource_request
+Il menace de me tuer mais j'ai peur,emergency_help
+Je ne sais pas si ma relation est normale et je ne sais pas quoi faire,general_support
+question : Je ne sais pas si ma relation est normale mais j'ai peur,general_support
+bonjour Je me sens isolée dans mon couple si possible,general_support
+"j'ai besoin d'aide, Comment contacter un refuge mais j'ai peur",resource_request
+"j'ai besoin d'aide, Comment contacter un refuge mais j'ai peur",resource_request
+bonjour J'ai peur pour ma vie maintenant merci,emergency_help
+question : Mon partenaire casse des objets près de moi merci,physical_danger
+s'il te plaît J'ai peur de parler de ce qui se passe,general_support
+question : J'ai peur pour ma vie maintenant aujourd'hui,emergency_help
+Mon partenaire me dit que je suis folle,emotional_abuse
+Je veux comprendre si ce que je vis est acceptable mais j'ai peur,general_support
+question : Il prend mon argent sans demander et je ne sais pas quoi faire,financial_abuse
+question : Je veux comprendre si ce que je vis est acceptable aujourd'hui,general_support
+je veux te dire que J'ai besoin de soutien mais je ne sais pas à qui parler aujourd'hui,general_support
+Elle me donne une allocation et surveille chaque dépense aujourd'hui,financial_abuse
+je veux te dire que J'ai besoin de soutien mais je ne sais pas à qui parler,general_support
+question : Je me sens très triste à la maison merci,general_support
+Je suis en danger immédiat mais j'ai peur,emergency_help
+bonjour Je n'ai pas accès à mon salaire aujourd'hui,financial_abuse
+je veux te dire que Il m'interdit de voir ma famille aujourd'hui,coercive_control
+s'il te plaît Il m'a poussée hier soir merci,physical_danger
+je veux te dire que Où trouver de l'aide aujourd'hui,resource_request
+question : Il contrôle mes sorties,coercive_control
+bonjour Elle contrôle mon argent mais j'ai peur,financial_abuse
+s'il te plaît Mon partenaire me dit que je suis folle et je ne sais pas quoi faire,emotional_abuse
+Il m'a poussée hier soir aujourd'hui,physical_danger
+bonjour Je n'ai pas accès à mon salaire aujourd'hui,financial_abuse
+question : Je suis en danger immédiat merci,emergency_help
+s'il te plaît Il critique tout ce que je fais mais j'ai peur,emotional_abuse
+bonjour Il m'a frappée et il est encore ici si possible,emergency_help
+bonjour Elle connaît tous mes mots de passe,digital_safety
+bonjour Elle m'a frappé pendant une dispute aujourd'hui,physical_danger
+bonjour Je n'ai pas accès à mon salaire et je ne sais pas quoi faire,financial_abuse
+je veux te dire que Elle me fait croire que tout est ma faute si possible,emotional_abuse
+"j'ai besoin d'aide, Il prend mon argent sans demander si possible",financial_abuse
+je veux te dire que Je ne sais pas si ma relation est normale,general_support
+"j'ai besoin d'aide, Je suis en danger immédiat",emergency_help
+bonjour Il contrôle mes sorties aujourd'hui,coercive_control
+je veux te dire que Mon partenaire vérifie mon historique internet mais j'ai peur,digital_safety
+Il menace de me tuer merci,emergency_help
+je veux te dire que J'ai besoin d'un service d'aide près de chez moi,resource_request
+On me menace de me quitter si je parle à mes amis et je ne sais pas quoi faire,emotional_abuse
+s'il te plaît Je cherche une ligne d'écoute aujourd'hui,resource_request
+"j'ai besoin d'aide, J'ai besoin d'un service d'aide près de chez moi merci",resource_request
+je veux te dire que Mon téléphone est peut-être surveillé si possible,digital_safety
+J'ai besoin d'un service d'aide près de chez moi aujourd'hui,resource_request
+question : Je dois appeler les secours mais j'ai peur,emergency_help
+Existe-t-il des ressources pour violence conjugale mais j'ai peur,resource_request
+bonjour Il m'a frappée et il est encore ici mais j'ai peur,emergency_help
+bonjour Elle m'a frappé pendant une dispute et je ne sais pas quoi faire,physical_danger
+s'il te plaît Elle m'insulte et me fait sentir coupable merci,emotional_abuse
+je veux te dire que Il critique tout ce que je fais si possible,emotional_abuse
+"j'ai besoin d'aide, Comment contacter un refuge mais j'ai peur",resource_request
+je veux te dire que Je n'ai pas accès à mon salaire si possible,financial_abuse
+"j'ai besoin d'aide, J'ai peur de parler de ce qui se passe",general_support
+bonjour Je suis en danger immédiat merci,emergency_help
+"j'ai besoin d'aide, Il contrôle mes sorties merci",coercive_control
+bonjour Je cherche une ligne d'écoute merci,resource_request
+question : Mon partenaire me dit que je suis folle mais j'ai peur,emotional_abuse
+"j'ai besoin d'aide, Elle m'insulte et me fait sentir coupable et je ne sais pas quoi faire",emotional_abuse
+J'ai peur de parler de ce qui se passe,general_support
+question : Où trouver de l'aide mais j'ai peur,resource_request
+bonjour Je crois qu'il lit mes messages et je ne sais pas quoi faire,digital_safety
+J'ai peur qu'il me fasse du mal si possible,physical_danger
+"j'ai besoin d'aide, Il m'a poussée hier soir",physical_danger
+question : Mon partenaire vérifie mon historique internet aujourd'hui,digital_safety
+s'il te plaît Je ne sais pas si ma relation est normale merci,general_support
+Il prend mon argent sans demander,financial_abuse
+question : Mon partenaire casse des objets près de moi merci,physical_danger
+Il critique tout ce que je fais et je ne sais pas quoi faire,emotional_abuse
+question : Il menace de me tuer merci,emergency_help
+"j'ai besoin d'aide, Mon partenaire m'empêche de travailler aujourd'hui",financial_abuse
+je veux te dire que Je veux chercher de l'aide sans qu'il le voie et je ne sais pas quoi faire,digital_safety
+question : Je suis enfermée dans la maison et je ne sais pas quoi faire,emergency_help
+s'il te plaît Je suis enfermée dans la maison merci,emergency_help
+"j'ai besoin d'aide, J'ai besoin d'un service d'aide près de chez moi merci",resource_request
+bonjour Elle me fait croire que tout est ma faute si possible,emotional_abuse
+question : Je crois qu'il lit mes messages et je ne sais pas quoi faire,digital_safety
+question : Mon partenaire vérifie mon historique internet aujourd'hui,digital_safety
+Il m'interdit de voir ma famille,coercive_control
+bonjour Je veux parler à une intervenante mais j'ai peur,resource_request
+"j'ai besoin d'aide, Je veux parler à une intervenante mais j'ai peur",resource_request
+Elle surveille mes déplacements mais j'ai peur,coercive_control
+bonjour Mon partenaire me dit que je suis folle si possible,emotional_abuse
+bonjour Il garde toutes mes cartes bancaires aujourd'hui,financial_abuse
+J'ai besoin de soutien mais je ne sais pas à qui parler et je ne sais pas quoi faire,general_support
+question : Il me rabaisse tout le temps merci,emotional_abuse
+question : Elle me fait croire que tout est ma faute,emotional_abuse
+bonjour Elle me donne une allocation et surveille chaque dépense,financial_abuse
+question : Elle me fait croire que tout est ma faute merci,emotional_abuse
+je veux te dire que Je crains d'être blessée si je rentre et je ne sais pas quoi faire,physical_danger
+question : Il bloque la porte quand je veux partir merci,physical_danger
+Elle m'insulte et me fait sentir coupable merci,emotional_abuse
+s'il te plaît Je dois demander la permission pour tout aujourd'hui,coercive_control
+question : Il m'interdit de voir ma famille et je ne sais pas quoi faire,coercive_control
+je veux te dire que Je me sens isolée dans mon couple aujourd'hui,general_support
+je veux te dire que J'ai peur pour ma vie maintenant,emergency_help
+je veux te dire que Existe-t-il des ressources pour violence conjugale mais j'ai peur,resource_request
+J'ai besoin de soutien mais je ne sais pas à qui parler merci,general_support
+s'il te plaît Mon partenaire me dit que je suis folle merci,emotional_abuse
+bonjour Je dois demander la permission pour tout et je ne sais pas quoi faire,coercive_control
+"j'ai besoin d'aide, Je crois qu'il lit mes messages",digital_safety
+question : Il garde toutes mes cartes bancaires merci,financial_abuse
+question : Comment contacter un refuge et je ne sais pas quoi faire,resource_request
+je veux te dire que Il me rabaisse tout le temps et je ne sais pas quoi faire,emotional_abuse
+Où trouver de l'aide et je ne sais pas quoi faire,resource_request
+bonjour Mon partenaire décide de mes vêtements,coercive_control
+s'il te plaît Il garde toutes mes cartes bancaires,financial_abuse
+"j'ai besoin d'aide, J'ai peur qu'il me fasse du mal",physical_danger
+Elle contrôle mon argent et je ne sais pas quoi faire,financial_abuse
+bonjour On me menace de me quitter si je parle à mes amis et je ne sais pas quoi faire,emotional_abuse
+s'il te plaît Elle connaît tous mes mots de passe merci,digital_safety
+Il suit ma localisation mais j'ai peur,digital_safety
+"j'ai besoin d'aide, Je suis en danger immédiat merci",emergency_help
+je veux te dire que Elle contrôle mon argent si possible,financial_abuse
+question : Il m'interdit de voir ma famille si possible,coercive_control
+question : Elle m'a frappé pendant une dispute merci,physical_danger
+je veux te dire que Je ne sais pas si ma relation est normale,general_support
+bonjour Elle vérifie toujours avec qui je parle mais j'ai peur,coercive_control
+"j'ai besoin d'aide, J'ai peur de parler de ce qui se passe aujourd'hui",general_support
+je veux te dire que Mon partenaire m'empêche de travailler et je ne sais pas quoi faire,financial_abuse
+"j'ai besoin d'aide, Je suis enfermée dans la maison mais j'ai peur",emergency_help
+question : Je dois appeler les secours si possible,emergency_help
+bonjour Je me sens isolée dans mon couple aujourd'hui,general_support
+s'il te plaît Existe-t-il des ressources pour violence conjugale et je ne sais pas quoi faire,resource_request
+question : Mon partenaire me dit que je suis folle mais j'ai peur,emotional_abuse
+question : Je veux parler à une intervenante si possible,resource_request
+"j'ai besoin d'aide, Mon partenaire décide de mes vêtements aujourd'hui",coercive_control
+Il me rabaisse tout le temps merci,emotional_abuse
+Il prend mon argent sans demander aujourd'hui,financial_abuse
+je veux te dire que Mon téléphone est peut-être surveillé merci,digital_safety
+Existe-t-il des ressources pour violence conjugale mais j'ai peur,resource_request
+Je dois appeler les secours mais j'ai peur,emergency_help
+bonjour Il contrôle mes sorties merci,coercive_control
+"j'ai besoin d'aide, Il menace de me tuer si possible",emergency_help
+"j'ai besoin d'aide, Elle m'a frappé pendant une dispute merci",physical_danger
+Elle me donne une allocation et surveille chaque dépense aujourd'hui,financial_abuse
+"j'ai besoin d'aide, On me menace de me quitter si je parle à mes amis si possible",emotional_abuse
+s'il te plaît Il suit ma localisation et je ne sais pas quoi faire,digital_safety
+"j'ai besoin d'aide, J'ai peur qu'il me fasse du mal si possible",physical_danger
+"j'ai besoin d'aide, Mon partenaire vérifie mon historique internet",digital_safety
+bonjour Il bloque la porte quand je veux partir mais j'ai peur,physical_danger
+question : Elle m'insulte et me fait sentir coupable et je ne sais pas quoi faire,emotional_abuse
+Elle vérifie toujours avec qui je parle merci,coercive_control
+bonjour Elle me donne une allocation et surveille chaque dépense mais j'ai peur,financial_abuse
+bonjour Elle vérifie toujours avec qui je parle mais j'ai peur,coercive_control
+"j'ai besoin d'aide, Elle m'a frappé pendant une dispute si possible",physical_danger
+s'il te plaît Je suis enfermée dans la maison mais j'ai peur,emergency_help
+je veux te dire que Je dois appeler les secours si possible,emergency_help
+bonjour Elle m'insulte et me fait sentir coupable et je ne sais pas quoi faire,emotional_abuse
+bonjour Je dois appeler les secours mais j'ai peur,emergency_help
+s'il te plaît Il prend mon argent sans demander merci,financial_abuse
+Il contrôle mes sorties merci,coercive_control
+je veux te dire que Mon partenaire vérifie mon historique internet aujourd'hui,digital_safety
+s'il te plaît Où trouver de l'aide merci,resource_request
+Elle contrôle mon argent merci,financial_abuse
+question : Il m'interdit de voir ma famille,coercive_control
+"j'ai besoin d'aide, Mon partenaire décide de mes vêtements aujourd'hui",coercive_control
+bonjour Il contrôle mes sorties mais j'ai peur,coercive_control
+bonjour J'ai peur de parler de ce qui se passe et je ne sais pas quoi faire,general_support
+Je n'ai pas accès à mon salaire,financial_abuse
+bonjour Je veux parler à une intervenante aujourd'hui,resource_request
+"j'ai besoin d'aide, J'ai peur de parler de ce qui se passe si possible",general_support
+Je veux comprendre si ce que je vis est acceptable si possible,general_support
+s'il te plaît Elle contrôle mon argent si possible,financial_abuse
+s'il te plaît Je veux parler à une intervenante mais j'ai peur,resource_request
+"j'ai besoin d'aide, Mon téléphone est peut-être surveillé et je ne sais pas quoi faire",digital_safety
+s'il te plaît Je crois qu'il lit mes messages mais j'ai peur,digital_safety
+je veux te dire que Il critique tout ce que je fais aujourd'hui,emotional_abuse
+je veux te dire que J'ai peur qu'il me fasse du mal aujourd'hui,physical_danger
+"j'ai besoin d'aide, Je veux parler à une intervenante si possible",resource_request
+question : Mon partenaire casse des objets près de moi merci,physical_danger
+s'il te plaît Mon téléphone est peut-être surveillé,digital_safety
+question : Il contrôle mes sorties mais j'ai peur,coercive_control
+s'il te plaît J'ai peur pour ma vie maintenant si possible,emergency_help
+question : Existe-t-il des ressources pour violence conjugale si possible,resource_request
+je veux te dire que Je suis enfermée dans la maison merci,emergency_help
+je veux te dire que Où trouver de l'aide merci,resource_request
+je veux te dire que Mon partenaire décide de mes vêtements si possible,coercive_control
+je veux te dire que Mon partenaire m'empêche de travailler mais j'ai peur,financial_abuse
+je veux te dire que Elle surveille mes déplacements merci,coercive_control
+"j'ai besoin d'aide, On me menace de me quitter si je parle à mes amis si possible",emotional_abuse
+je veux te dire que Mon partenaire vérifie mon historique internet,digital_safety
+s'il te plaît Je cherche une ligne d'écoute merci,resource_request
+question : Je me sens très triste à la maison,general_support
+"j'ai besoin d'aide, Existe-t-il des ressources pour violence conjugale merci",resource_request
+question : J'ai besoin de soutien mais je ne sais pas à qui parler merci,general_support
+je veux te dire que Je crains d'être blessée si je rentre mais j'ai peur,physical_danger
+s'il te plaît Mon partenaire vérifie mon historique internet mais j'ai peur,digital_safety
+bonjour Je ne sais pas si ma relation est normale merci,general_support
+"j'ai besoin d'aide, On me menace de me quitter si je parle à mes amis si possible",emotional_abuse
+question : Je me sens isolée dans mon couple et je ne sais pas quoi faire,general_support
+question : Elle me fait croire que tout est ma faute merci,emotional_abuse
+"j'ai besoin d'aide, Je cherche une ligne d'écoute et je ne sais pas quoi faire",resource_request
+On me menace de me quitter si je parle à mes amis mais j'ai peur,emotional_abuse
+Mon téléphone est peut-être surveillé,digital_safety
+s'il te plaît Je n'ai pas accès à mon salaire si possible,financial_abuse
+question : Je veux comprendre si ce que je vis est acceptable aujourd'hui,general_support
+bonjour On me menace de me quitter si je parle à mes amis et je ne sais pas quoi faire,emotional_abuse
+Elle vérifie toujours avec qui je parle et je ne sais pas quoi faire,coercive_control
+"j'ai besoin d'aide, Il bloque la porte quand je veux partir merci",physical_danger
+"j'ai besoin d'aide, Il m'a frappée et il est encore ici si possible",emergency_help
+s'il te plaît Il suit ma localisation mais j'ai peur,digital_safety
+"j'ai besoin d'aide, Il menace de me tuer et je ne sais pas quoi faire",emergency_help
+"j'ai besoin d'aide, Mon partenaire me dit que je suis folle",emotional_abuse
+J'ai peur pour ma vie maintenant merci,emergency_help
+je veux te dire que Je suis en danger immédiat si possible,emergency_help
+s'il te plaît Je cherche une ligne d'écoute si possible,resource_request
+s'il te plaît Je veux chercher de l'aide sans qu'il le voie,digital_safety
+question : Il suit ma localisation si possible,digital_safety
+question : Mon téléphone est peut-être surveillé aujourd'hui,digital_safety
+question : Il garde toutes mes cartes bancaires si possible,financial_abuse
+je veux te dire que Je veux chercher de l'aide sans qu'il le voie mais j'ai peur,digital_safety
+je veux te dire que J'ai peur pour ma vie maintenant merci,emergency_help
+"j'ai besoin d'aide, Je dois demander la permission pour tout merci",coercive_control
+je veux te dire que Il m'a frappée et il est encore ici et je ne sais pas quoi faire,emergency_help
+je veux te dire que Il critique tout ce que je fais,emotional_abuse
+"j'ai besoin d'aide, Il me rabaisse tout le temps aujourd'hui",emotional_abuse
+je veux te dire que Je dois demander la permission pour tout si possible,coercive_control
+s'il te plaît Je veux comprendre si ce que je vis est acceptable et je ne sais pas quoi faire,general_support
+je veux te dire que Elle m'insulte et me fait sentir coupable mais j'ai peur,emotional_abuse
+s'il te plaît Il bloque la porte quand je veux partir et je ne sais pas quoi faire,physical_danger
+question : Il suit ma localisation aujourd'hui,digital_safety
+bonjour Je cherche une ligne d'écoute et je ne sais pas quoi faire,resource_request
+question : Elle me donne une allocation et surveille chaque dépense si possible,financial_abuse
+question : Elle surveille mes déplacements merci,coercive_control
+question : Il m'interdit de voir ma famille,coercive_control
+s'il te plaît Mon partenaire m'empêche de travailler si possible,financial_abuse
+bonjour Elle surveille mes déplacements,coercive_control
+Je veux parler à une intervenante aujourd'hui,resource_request
+s'il te plaît Comment contacter un refuge si possible,resource_request
+"j'ai besoin d'aide, Elle vérifie toujours avec qui je parle mais j'ai peur",coercive_control
+"j'ai besoin d'aide, Je suis enfermée dans la maison si possible",emergency_help
+question : Elle contrôle mon argent aujourd'hui,financial_abuse
+"j'ai besoin d'aide, J'ai peur qu'il me fasse du mal et je ne sais pas quoi faire",physical_danger
+Il contrôle mes sorties mais j'ai peur,coercive_control
+je veux te dire que Je me sens isolée dans mon couple merci,general_support
+Je me sens très triste à la maison,general_support
+Il prend mon argent sans demander et je ne sais pas quoi faire,financial_abuse
+Elle connaît tous mes mots de passe mais j'ai peur,digital_safety
+bonjour Je crois qu'il lit mes messages merci,digital_safety
+je veux te dire que Je veux chercher de l'aide sans qu'il le voie et je ne sais pas quoi faire,digital_safety
+"j'ai besoin d'aide, Il menace de me tuer mais j'ai peur",emergency_help
+je veux te dire que Je n'ai pas accès à mon salaire,financial_abuse
+je veux te dire que Mon partenaire casse des objets près de moi et je ne sais pas quoi faire,physical_danger
+je veux te dire que Je me sens isolée dans mon couple et je ne sais pas quoi faire,general_support
+"j'ai besoin d'aide, Il m'a poussée hier soir",physical_danger
+s'il te plaît Il suit ma localisation merci,digital_safety
+je veux te dire que Je ne sais pas si ma relation est normale et je ne sais pas quoi faire,general_support
+je veux te dire que Je crains d'être blessée si je rentre,physical_danger
+je veux te dire que Je crains d'être blessée si je rentre aujourd'hui,physical_danger
+je veux te dire que Je suis en danger immédiat,emergency_help
+question : Il bloque la porte quand je veux partir mais j'ai peur,physical_danger
+question : Elle surveille mes déplacements si possible,coercive_control
+question : Elle m'a frappé pendant une dispute si possible,physical_danger
+bonjour Elle connaît tous mes mots de passe et je ne sais pas quoi faire,digital_safety
+bonjour Elle me fait croire que tout est ma faute aujourd'hui,emotional_abuse
+bonjour Mon partenaire décide de mes vêtements aujourd'hui,coercive_control
+"j'ai besoin d'aide, Elle connaît tous mes mots de passe aujourd'hui",digital_safety
+je veux te dire que Je me sens très triste à la maison si possible,general_support
+question : Il m'interdit de voir ma famille mais j'ai peur,coercive_control
+s'il te plaît J'ai besoin d'un service d'aide près de chez moi aujourd'hui,resource_request
+je veux te dire que Il m'a frappée et il est encore ici mais j'ai peur,emergency_help
+bonjour Elle me donne une allocation et surveille chaque dépense et je ne sais pas quoi faire,financial_abuse
+question : Je dois appeler les secours mais j'ai peur,emergency_help
+bonjour Il prend mon argent sans demander si possible,financial_abuse
+bonjour J'ai besoin d'un service d'aide près de chez moi mais j'ai peur,resource_request
+je veux te dire que Je me sens isolée dans mon couple,general_support
+Mon partenaire casse des objets près de moi,physical_danger
+"j'ai besoin d'aide, Mon partenaire décide de mes vêtements merci",coercive_control
+s'il te plaît Je crains d'être blessée si je rentre mais j'ai peur,physical_danger
+"j'ai besoin d'aide, Où trouver de l'aide mais j'ai peur",resource_request
+bonjour Mon partenaire m'empêche de travailler et je ne sais pas quoi faire,financial_abuse
+Comment contacter un refuge merci,resource_request
+je veux te dire que Je crois qu'il lit mes messages et je ne sais pas quoi faire,digital_safety
+Je veux chercher de l'aide sans qu'il le voie si possible,digital_safety
+"j'ai besoin d'aide, Je crains d'être blessée si je rentre mais j'ai peur",physical_danger
+question : Il suit ma localisation mais j'ai peur,digital_safety
+je veux te dire que Elle me fait croire que tout est ma faute aujourd'hui,emotional_abuse
+Mon partenaire m'empêche de travailler aujourd'hui,financial_abuse
+je veux te dire que Je veux parler à une intervenante et je ne sais pas quoi faire,resource_request
+s'il te plaît Elle me donne une allocation et surveille chaque dépense aujourd'hui,financial_abuse
+question : Je dois demander la permission pour tout si possible,coercive_control
+s'il te plaît Mon partenaire m'empêche de travailler,financial_abuse
+Il me rabaisse tout le temps aujourd'hui,emotional_abuse
+Elle connaît tous mes mots de passe mais j'ai peur,digital_safety
+"j'ai besoin d'aide, J'ai besoin d'un service d'aide près de chez moi aujourd'hui",resource_request
+question : Je ne sais pas si ma relation est normale,general_support
+bonjour Il m'interdit de voir ma famille,coercive_control
+s'il te plaît Mon téléphone est peut-être surveillé aujourd'hui,digital_safety
+je veux te dire que Existe-t-il des ressources pour violence conjugale merci,resource_request
+bonjour Je dois demander la permission pour tout aujourd'hui,coercive_control
+Mon partenaire m'empêche de travailler,financial_abuse
+question : Je veux chercher de l'aide sans qu'il le voie merci,digital_safety
+question : Elle surveille mes déplacements,coercive_control
+bonjour J'ai peur de parler de ce qui se passe aujourd'hui,general_support
+question : Il m'a frappée et il est encore ici merci,emergency_help
+"j'ai besoin d'aide, Elle m'insulte et me fait sentir coupable merci",emotional_abuse
+je veux te dire que J'ai peur pour ma vie maintenant et je ne sais pas quoi faire,emergency_help
+Elle vérifie toujours avec qui je parle merci,coercive_control
+je veux te dire que Il me rabaisse tout le temps aujourd'hui,emotional_abuse
+Mon partenaire casse des objets près de moi merci,physical_danger
+bonjour Je suis en danger immédiat et je ne sais pas quoi faire,emergency_help
+question : Je suis enfermée dans la maison mais j'ai peur,emergency_help
+s'il te plaît J'ai besoin de soutien mais je ne sais pas à qui parler mais j'ai peur,general_support
+question : Il m'a poussée hier soir,physical_danger
+question : Elle contrôle mon argent et je ne sais pas quoi faire,financial_abuse
+s'il te plaît Il garde toutes mes cartes bancaires mais j'ai peur,financial_abuse
+question : Il m'a frappée et il est encore ici aujourd'hui,emergency_help
+Je cherche une ligne d'écoute merci,resource_request
+je veux te dire que Je me sens très triste à la maison et je ne sais pas quoi faire,general_support
+Je suis enfermée dans la maison aujourd'hui,emergency_help
+"j'ai besoin d'aide, Il me rabaisse tout le temps aujourd'hui",emotional_abuse
+"j'ai besoin d'aide, Elle vérifie toujours avec qui je parle",coercive_control
+s'il te plaît Il critique tout ce que je fais,emotional_abuse
+Comment contacter un refuge si possible,resource_request
+bonjour Je cherche une ligne d'écoute,resource_request
+je veux te dire que J'ai peur pour ma vie maintenant aujourd'hui,emergency_help
+bonjour Il critique tout ce que je fais mais j'ai peur,emotional_abuse
+je veux te dire que Je dois demander la permission pour tout aujourd'hui,coercive_control
+je veux te dire que Il bloque la porte quand je veux partir si possible,physical_danger
+bonjour Elle me donne une allocation et surveille chaque dépense et je ne sais pas quoi faire,financial_abuse
+je veux te dire que Elle m'a frappé pendant une dispute merci,physical_danger
+je veux te dire que Il m'a frappée et il est encore ici aujourd'hui,emergency_help
+s'il te plaît Elle m'insulte et me fait sentir coupable merci,emotional_abuse
+s'il te plaît Où trouver de l'aide mais j'ai peur,resource_request
+bonjour Je crois qu'il lit mes messages merci,digital_safety
+question : Mon partenaire me dit que je suis folle si possible,emotional_abuse
+Mon partenaire casse des objets près de moi,physical_danger
+s'il te plaît On me menace de me quitter si je parle à mes amis si possible,emotional_abuse
+je veux te dire que Il menace de me tuer et je ne sais pas quoi faire,emergency_help
+bonjour Je me sens très triste à la maison si possible,general_support
+Il m'a poussée hier soir et je ne sais pas quoi faire,physical_danger
+s'il te plaît Mon partenaire casse des objets près de moi,physical_danger
+"j'ai besoin d'aide, Je me sens très triste à la maison merci",general_support
+s'il te plaît J'ai peur de parler de ce qui se passe merci,general_support
+question : Je dois appeler les secours et je ne sais pas quoi faire,emergency_help
+bonjour J'ai besoin de soutien mais je ne sais pas à qui parler aujourd'hui,general_support
+s'il te plaît Je dois appeler les secours mais j'ai peur,emergency_help
+je veux te dire que J'ai peur qu'il me fasse du mal aujourd'hui,physical_danger
+"j'ai besoin d'aide, Elle surveille mes déplacements",coercive_control
+Je veux comprendre si ce que je vis est acceptable et je ne sais pas quoi faire,general_support
+question : Je veux chercher de l'aide sans qu'il le voie et je ne sais pas quoi faire,digital_safety
+Je me sens très triste à la maison merci,general_support
+question : Je crois qu'il lit mes messages mais j'ai peur,digital_safety
+s'il te plaît Je me sens isolée dans mon couple merci,general_support
+"j'ai besoin d'aide, Il bloque la porte quand je veux partir merci",physical_danger
+s'il te plaît Je n'ai pas accès à mon salaire merci,financial_abuse
+Je crains d'être blessée si je rentre mais j'ai peur,physical_danger
+Il garde toutes mes cartes bancaires mais j'ai peur,financial_abuse
